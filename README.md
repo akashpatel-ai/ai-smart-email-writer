@@ -1,6 +1,6 @@
 # Smart Email Writer
 
-A command-line assistant that drafts, polishes, and shortens emails automatically, then lets you ask follow-up questions such as suggesting relevant attachments. Built with [LangChain](https://python.langchain.com/), the [Mistral](https://mistral.ai/) LLM, and [Tavily](https://tavily.com/) web search.
+A command-line assistant that drafts, polishes, and shortens emails automatically, then lets you ask follow-up questions such as suggesting relevant attachments. Built with [LangChain](https://python.langchain.com/), Google [Gemini](https://ai.google.dev/) LLM, and [Tavily](https://tavily.com/) web search.
 
 ## What it does
 
@@ -39,7 +39,7 @@ After the email is generated, a LangChain agent is created with `create_agent(mo
 ## Requirements
 
 - Python 3.10+
-- A [Mistral API key](https://console.mistral.ai/)
+- A [Google API key](https://aistudio.google.com/apikey)
 - A [Tavily API key](https://app.tavily.com/)
 
 ## Setup
@@ -56,7 +56,7 @@ pip install -r requirements.txt
 Create a `.env` file in the project root:
 
 ```env
-MISTRAL_API_KEY=your_mistral_api_key
+GOOGLE_API_KEY=your_google_api_key
 TAVILY_API_KEY=your_tavily_api_key
 ```
 

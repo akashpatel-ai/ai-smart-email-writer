@@ -4,7 +4,7 @@ load_dotenv()
 import os
 import re
 import streamlit as st
-from langchain_mistralai import ChatMistralAI
+from langchain_google_genai import ChatGoogleGenerativeAI
 from langchain_core.tools import tool
 from langchain_core.messages import HumanMessage, SystemMessage
 from langchain.agents import create_agent
@@ -192,7 +192,7 @@ for k, v in [("final_email", None), ("topic", ""), ("tone", "formal"), ("attachm
 # ── LangChain ─────────────────────────────────────────────
 @st.cache_resource
 def get_chain_and_agent():
-    llm    = ChatMistralAI(model="mistral-small-2506")
+    llm    = ChatGoogleGenerativeAI(model="gemini-2.5-flash-lite")
     parser = StrOutputParser()
     tavily_client = TavilyClient(api_key=os.getenv("TAVILY_API_KEY"))
 

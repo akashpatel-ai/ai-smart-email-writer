@@ -3,8 +3,8 @@ langchain
 langchain-core
 langchain-community
 
-# Mistral
-langchain-mistralai
+# Google Gemini
+langchain-google-genai
 
 # Environment Variables
 python-dotenv
